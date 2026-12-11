@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sandbox playground</title>
+<style>body{font-family:sans-serif;margin:2rem}#count{margin-left:.5rem;font-weight:bold}</style>
+</head>
+<body>
+<h1>Sandbox playground</h1>
+<button id="btn">Count</button>
+<span id="count">0</span>
+<script>
+var n = 0;
+document.getElementById("btn").addEventListener("click", function () {
+  n++;
+  document.getElementById("count").textContent = n;
+});
+</script>
+</body>
+</html>
